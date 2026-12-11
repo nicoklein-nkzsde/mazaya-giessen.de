@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mazaya Gießen – Shawarma, Hähnchen, Falafel</title>
+<meta name="description" content="Restaurant Mazaya in der Bahnhofstraße 92, Gießen: Shawarma, Döner, Hähnchen, Falafel, Burger und Pizza. Vorbestellen per WhatsApp oder Telefon: 01521 0156764.">
+<meta name="theme-color" content="#0b0a08">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Mazaya Gießen – Shawarma, Hähnchen, Falafel">
+<meta property="og:description" content="Bahnhofstraße 92, Gießen. Täglich 9–23 Uhr. Vorbestellen per WhatsApp oder Telefon: 01521 0156764.">
+<link rel="canonical" href="https://mazaya-giessen.de/">
+<meta property="og:url" content="https://mazaya-giessen.de/">
+<meta property="og:image" content="https://mazaya-giessen.de/img/mazaya-mexicano.jpg">
+<meta property="og:locale" content="de_DE">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Mazaya","alternateName":"مطعم مزايا","servesCuisine":["Arabisch","Shawarma","Falafel"],"telephone":"+4915210156764","address":{"@type":"PostalAddress","streetAddress":"Bahnhofstraße 92","postalCode":"35390","addressLocality":"Gießen","addressCountry":"DE"},"url":"https://mazaya-giessen.de/","image":"https://mazaya-giessen.de/img/mazaya-mexicano.jpg","openingHours":"Mo-Su 09:00-23:00"}
+</script>
+<style>
+:root{--bg:#0b0a08;--panel:#15130f;--line:#2a251b;--line2:#5a4e36;--gold:#c9a24a;--gold2:#e6c97a;--ink:#f3ead8;--soft:#cfc4ad;--mute:#b5aa94}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold2)}a:hover{color:var(--ink)}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+.kufi{font-family:'Reem Kufi',sans-serif}
+h1,h2,h3{margin:0;line-height:1.05}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:999px;padding:14px 26px;font-weight:700;border:1px solid var(--gold);white-space:nowrap}
+.btn.solid{background:var(--gold);color:var(--bg)}
+.btn.solid:hover{background:var(--gold2);color:var(--bg)}
+.btn.ghost{color:var(--ink);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--gold)}
+.btn.sm{padding:10px 18px;font-size:14px}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+
+/* Header */
+header{position:sticky;top:0;z-index:10;background:rgba(11,10,8,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
+.logo{text-decoration:none;color:var(--gold2);display:flex;align-items:center;gap:12px}
+.logo b{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:30px;letter-spacing:.06em}
+.logo span{color:var(--gold);font-size:18px;border-left:1px solid var(--line2);padding-left:12px}
+nav.main{display:flex;flex-wrap:wrap;gap:24px;font-size:14px;font-weight:500}
+nav.main a{text-decoration:none;color:var(--ink)}
+nav.main a:hover{color:var(--gold2)}
+.hd .cta{display:flex;gap:10px}
+
+/* Hero */
+.hero{position:relative;min-height:min(92svh,880px);display:flex;align-items:flex-end;overflow:hidden;background:#0b0a08}
+.hero .hbg{position:absolute;top:0;right:0;bottom:0;width:66%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero .hshade{position:absolute;inset:0;background:linear-gradient(90deg,#0b0a08 0%,#0b0a08 34%,rgba(11,10,8,.55) 50%,rgba(11,10,8,.05) 72%,rgba(11,10,8,.25) 100%),linear-gradient(0deg,#0b0a08 0%,rgba(11,10,8,0) 28%),linear-gradient(180deg,rgba(11,10,8,.6) 0%,rgba(11,10,8,0) 20%)}
+.hero .in{position:relative;width:100%;padding-top:140px;padding-bottom:80px}
+.hero .txt{max-width:600px}
+.hero .ar{margin:0;font-size:clamp(30px,4.4vw,46px);color:var(--gold);line-height:1.2}
+.hero h1{font-size:clamp(76px,11.5vw,138px);line-height:.88;font-weight:600;color:var(--gold2);letter-spacing:.02em}
+.hero .city{margin:14px 0 0;font-size:14px;font-weight:700;letter-spacing:.3em;color:var(--soft)}
+.hero .city span{letter-spacing:0;color:var(--gold);font-size:18px}
+.hero p.lead{margin:22px 0 30px;font-size:18px;max-width:30em;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.cats-hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:34px;max-width:560px}
+.cats-hero div{border:1px solid rgba(201,162,74,.35);background:rgba(11,10,8,.5);backdrop-filter:blur(6px);border-radius:14px;padding:10px 8px;text-align:center}
+.cats-hero b{display:block;font-size:13px;letter-spacing:.04em}
+.cats-hero span{color:var(--gold);font-size:15px}
+
+/* Signature */
+.sig{padding:96px 0 88px}
+.sig-head{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between;margin-bottom:48px}
+.sig-head h2{font-size:clamp(40px,5vw,60px)}
+.sig-head h2 em{color:var(--gold2)}
+.sig-head p{margin:0;max-width:26em;color:var(--soft);font-size:17px}
+.sig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.card{margin:0;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid rgba(201,162,74,.45);padding:8px;background:#100e0b}
+.card .ph img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 12px 12px;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.card:hover .ph img{transform:scale(1.05)}
+.card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:20px}
+.card .n{font-size:28px;font-weight:600}
+.card .p{white-space:nowrap;font-weight:700;color:var(--gold2);font-variant-numeric:tabular-nums}
+.card p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.sig .more{margin-top:48px;text-align:center}
+
+/* Menu */
+.menu{padding-top:72px;border-top:1px solid var(--line)}
+.menu>.wrap>h2{font-size:56px;margin-bottom:10px}
+.menu .sub{margin:0 0 22px;color:var(--soft)}
+.cats{display:flex;gap:10px;overflow-x:auto;padding-bottom:16px;margin-bottom:36px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.cats a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line2);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500}
+.cats a:hover{border-color:var(--gold);color:var(--gold2)}
+.feature{display:flex;flex-wrap:wrap;gap:48px;align-items:center;margin-bottom:56px}
+.feature .pic{flex:1 1 300px;max-width:400px;aspect-ratio:4/5;border-radius:200px 200px 24px 24px;border:1px solid var(--gold);padding:12px}
+.feature .pic>div{width:100%;height:100%;border-radius:190px 190px 16px 16px;background:#17140e;overflow:hidden}
+.feature .pic{position:sticky;top:110px;align-self:flex-start}
+.feature .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.feature .sec{flex:1 1 380px;border:0;padding:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px 80px;margin-bottom:40px}
+.sec{border-top:1px solid var(--line);padding-top:28px}
+.sec h3{font-size:40px;color:var(--gold2);margin-bottom:6px}
+.sec .snote{margin:0 0 18px;font-size:14px;color:var(--gold)}
+.items{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.line{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.line strong{font-size:16px;font-weight:500}
+.prices{display:flex;gap:18px}
+.price{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;color:var(--gold2);min-width:4.2em;text-align:right}
+.ph{display:flex;justify-content:flex-end;gap:18px;font-size:13px;color:var(--gold);font-weight:700;margin-bottom:-6px}
+.ph span{min-width:4.2em;text-align:right}
+.desc{font-size:14px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);padding-bottom:56px;margin:0}
+
+/* Bestellen */
+.order{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0b0a08}
+.order .obg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 55%}
+.order .oshade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.95) 0%,rgba(11,10,8,.85) 50%,rgba(11,10,8,.6) 100%)}
+.order .in{position:relative}
+.order .in{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between;padding-top:96px;padding-bottom:96px}
+.order .t{flex:1 1 420px}
+.order h2{font-size:46px;margin-bottom:12px}
+.order p{margin:0;font-size:17px;max-width:32em;color:var(--soft)}
+.order p.ar{margin-top:8px;color:var(--gold);font-size:20px}
+.steps{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
+.steps li{display:flex;align-items:center;gap:10px}
+.steps b{font:600 30px 'Cormorant Garamond',serif;color:var(--gold);font-variant-numeric:lining-nums}
+.order-btns{display:flex;flex-direction:column;gap:12px;flex:0 1 340px}
+.bignr{font:700 clamp(30px,4vw,40px)/1 'DM Sans',sans-serif;color:var(--gold2);text-decoration:none;text-align:center;letter-spacing:.02em;font-variant-numeric:tabular-nums;margin-bottom:6px}
+.btn.big{padding:18px 28px;font-size:17px}
+.order .btn.ghost{background:rgba(11,10,8,.75);backdrop-filter:blur(6px)}
+
+/* Visit + footer */
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:40px;padding-top:64px;padding-bottom:64px}
+.visit h2{font-size:46px;color:var(--gold2);margin-bottom:12px}
+.visit h3{font:700 15px 'DM Sans',sans-serif;color:var(--gold);margin-bottom:12px}
+.visit p{margin:0 0 6px;color:var(--soft)}
+.hrs .line{border-bottom:1px solid var(--line);padding:7px 0}
+footer{border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:22px;font-size:13px;color:#8f8572}
+footer a{color:var(--mute)}
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:8px;background:var(--gold);color:var(--bg);text-decoration:none;font-weight:700;border-radius:999px;padding:14px 20px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.wa-float:hover{background:var(--gold2);color:var(--bg)}
+.wa-float svg{width:24px;height:24px}
+
+/* Geöffnet-Badge */
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--soft);margin-top:18px}
+.open i{width:9px;height:9px;border-radius:50%;background:#7a7a7a}
+.open.on i{background:#5fd07a;box-shadow:0 0 0 4px rgba(95,208,122,.18)}
+
+/* Intro */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:auto}
+#intro .half{position:absolute;top:0;bottom:0;width:50.5%;background:var(--bg);will-change:transform}
+#intro .half.l{left:0;border-right:1px solid rgba(201,162,74,.0)}
+#intro .half.r{right:0}
+#intro .ic{position:relative;width:min(400px,86vw);aspect-ratio:400/470;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;will-change:transform,opacity}
+#intro .iarch{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#intro .iarch path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+#intro .iar{margin:30px 0 4px;font-size:clamp(24px,6vw,32px);color:var(--gold);opacity:0}
+#intro .iname{margin:0;font:600 clamp(44px,12vw,68px)/1 'Cormorant Garamond',serif;letter-spacing:.04em;display:flex}
+#intro .iname span{display:inline-block;opacity:0;transform:translateY(40%);background:linear-gradient(100deg,#a07a2c 0%,#e6c97a 35%,#fff3cf 50%,#e6c97a 65%,#a07a2c 100%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro .iline{display:block;width:60%;height:1px;background:var(--gold);margin:16px 0 12px;transform:scaleX(0)}
+#intro .icity{margin:0;font-size:12px;font-weight:700;letter-spacing:.4em;color:var(--soft);opacity:0}
+#intro .iskip{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));background:transparent;border:1px solid var(--line2);color:var(--mute);border-radius:999px;padding:10px 18px;min-height:44px;font:500 13px 'DM Sans',sans-serif;cursor:pointer}
+#intro .iskip:hover{color:var(--ink);border-color:var(--gold)}
+body.lock{overflow:hidden}
+.rv{transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0) * 70ms)}
+body.pre .rv{opacity:0;transform:translateY(28px)}
+
+@media(max-width:860px){nav.main{order:3;width:100%;gap:18px}.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .cats-hero{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{min-height:auto}
+  .hero .in{padding-top:300px;padding-bottom:48px}
+  .hero .hshade{background:linear-gradient(0deg,#0b0a08 0%,#0b0a08 62%,rgba(11,10,8,.55) 76%,rgba(11,10,8,.05) 90%,rgba(11,10,8,.3) 100%)}
+  .hero .hbg{width:100%;bottom:auto;object-position:60% 30%;height:62%}
+  .sig{padding:64px 0}
+  .sig-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px) 8px}
+  .sig-grid .card{flex:0 0 78%;scroll-snap-align:start}
+  .feature .pic{position:static;max-width:100%}
+  .logo span{display:none}
+  .hd .cta .btn.ghost{display:none}
+  nav.main{flex-wrap:nowrap;overflow-x:auto;gap:20px}
+  nav.main a{flex:none}
+  .sig-grid{scroll-padding-inline:max(5vw,16px)}
+  .wa-float span{display:none}.wa-float{padding:14px}
+  footer .in{padding-bottom:88px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none}}
+</style>
+</head>
+<body class="lock pre">
+<div id="intro" aria-hidden="true">
+  <div class="half l"></div><div class="half r"></div>
+  <div class="ic">
+    <svg class="iarch" viewBox="0 0 400 470" preserveAspectRatio="none"><path pathLength="1" d="M1 469V200A199 199 0 0 1 399 200V469"/></svg>
+    <p class="iar kufi">مطعم مزايا</p>
+    <h2 class="iname"><span>M</span><span>A</span><span>Z</span><span>A</span><span>Y</span><span>A</span></h2>
+    <i class="iline"></i>
+    <p class="icity">GIESSEN</p>
+  </div>
+  <button class="iskip" type="button">Überspringen</button>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top"><b>MAZAYA</b><span class="kufi">مطعم مزايا</span></a>
+    <nav class="main" aria-label="Hauptmenü">
+      <a href="#gerichte">Gerichte</a>
+      <a href="#karte">Speisekarte</a>
+      <a href="#bestellen">Bestellen</a>
+      <a href="#besuch">Anfahrt</a>
+    </nav>
+    <div class="cta">
+      <a class="btn ghost sm js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg>Anrufen</a>
+      <a class="btn solid sm js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <img class="hbg" src="img/mazaya-mexicano.jpg" alt="" fetchpriority="high">
+  <div class="hshade"></div>
+  <div class="wrap in">
+    <div class="txt">
+      <p class="ar kufi">مطعم مزايا</p>
+      <h1 class="serif">MAZAYA</h1>
+      <p class="city">GIESSEN · <span class="kufi">غيسن</span></p>
+      <p class="open js-open"><i></i><span></span></p>
+      <p class="lead">Shawarma, Döner, Hähnchen vom Grill, Falafel, Burger und Pizza in der Bahnhofstraße 92, direkt am Gießener Bahnhof. Jetzt per WhatsApp oder Telefon vorbestellen, Liefern lassen auf Anfrage.</p>
+      <div class="btns">
+        <a class="btn solid js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>Jetzt vorbestellen</a>
+        <a class="btn ghost" href="#karte">Zur Speisekarte</a>
+      </div>
+      <div class="cats-hero">
+        <div><b>SHAWARMA</b><span class="kufi">شاورما</span></div>
+        <div><b>HÄHNCHEN</b><span class="kufi">دجاج مشوي</span></div>
+        <div><b>FALAFEL</b><span class="kufi">فلافل</span></div>
+        <div><b>BURGER</b><span class="kufi">برغر</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sig" id="gerichte">
+  <div class="wrap">
+    <div class="sig-head">
+      <h2 class="serif">Frisch vom Spieß,<br><em>direkt auf den Teller.</em></h2>
+      <p>Teller, Rollen und Crispy Chicken aus unserer Küche in der Bahnhofstraße. Zum Mitnehmen oder liefern lassen auf Anfrage.</p>
+    </div>
+    <div class="sig-grid">
+      <figure class="card">
+        <div class="ph"><img src="img/mazaya-arabischer-teller.jpg" alt="Arabischer Teller mit Shawarma-Rollen, Pommes und Knoblauchcreme" loading="lazy"></div>
+        <figcaption><span class="n serif">Arabischer Teller</span><span class="p">8,50 €</span></figcaption>
+        <p>Shawarma-Rollen in Stücken, Pommes, Knoblauchcreme, Pickles und Salat.</p>
+      </figure>
+      <figure class="card">
+        <div class="ph"><img src="img/mazaya-crispy-teller.jpg" alt="Crispy Teller mit knusprigem Hähnchen, Kartoffeln und Salat" loading="lazy"></div>
+        <figcaption><span class="n serif">Crispy Teller</span><span class="p">9,90 €</span></figcaption>
+        <p>Knuspriges Hähnchen mit Kartoffeln, Knoblauchcreme, Pickles und Salat.</p>
+      </figure>
+      <figure class="card">
+        <div class="ph"><img src="img/mazaya-mexicano.jpg" alt="Mexicano Teller mit getoastetem Fladenbrot, Salat und Knoblauchcreme" loading="lazy"></div>
+        <figcaption><span class="n serif">Mexicano Teller</span><span class="p">9,90 €</span></figcaption>
+        <p>Getoastetes Fladenbrot mit Hähnchen und Käse, dazu Knoblauchcreme, Krautsalat und Pickles.</p>
+      </figure>
+    </div>
+    <div class="more"><a class="btn ghost" href="#karte">Ganze Speisekarte ansehen →</a></div>
+  </div>
+</section>
+
+<section class="menu" id="karte">
+  <div class="wrap">
+    <h2 class="serif rv" style="--d:0">Speisekarte</h2>
+    <p class="sub rv" style="--d:1">Alle Preise inkl. MwSt. Zum Mitnehmen vorbestellen oder liefern lassen auf Anfrage.</p>
+    <nav class="cats rv" style="--d:2" aria-label="Kategorien" id="catNav"></nav>
+    <div class="feature rv" style="--d:3" id="featureWrap">
+      <div class="pic"><div><img src="img/mazaya-arabischer-teller.jpg" alt="Arabischer Teller bei Mazaya" loading="lazy"></div></div>
+    </div>
+    <div class="cols" id="menuCols"></div>
+    <p class="note">Hinweis: Bei Fragen zu Allergenen und Zusatzstoffen wende dich bitte an unser Personal.</p>
+  </div>
+</section>
+
+<section class="order" id="bestellen">
+  <img class="obg" src="img/mazaya-crispy-teller.jpg" alt="" loading="lazy">
+  <div class="oshade"></div>
+  <div class="wrap in">
+    <div class="t">
+      <h2 class="serif">Jetzt vorbestellen</h2>
+      <p>Schreib uns deine Bestellung per WhatsApp oder ruf an. Wir sagen dir, wann dein Essen fertig ist. Liefern lassen auf Anfrage.</p>
+      <p class="ar kufi">اطلب الآن · توصيل عند الطلب</p>
+      <ol class="steps">
+        <li><b>1</b>Aus der Karte aussuchen</li>
+        <li><b>2</b>WhatsApp schicken oder anrufen</li>
+        <li><b>3</b>Abholen oder liefern lassen</li>
+      </ol>
+    </div>
+    <div class="order-btns">
+      <a class="bignr js-tel js-tel-text" href="#bestellen"></a>
+      <a class="btn solid big js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>Per WhatsApp bestellen</a>
+      <a class="btn ghost big js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg>Anrufen</a>
+    </div>
+  </div>
+</section>
+
+<section id="besuch">
+  <div class="wrap visit">
+    <div>
+      <h2 class="serif">Besuch uns</h2>
+      <p>Restaurant Mazaya<br>Bahnhofstraße 92<br>35390 Gießen<br><span style="color:var(--gold)">Direkt am Bahnhof</span></p>
+      <p style="margin-top:14px"><a class="btn ghost sm" id="mapLink" href="#besuch" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Route planen</a></p>
+    </div>
+    <div class="hrs">
+      <h3>Öffnungszeiten</h3>
+      <div id="hours"></div>
+      <p class="open js-open"><i></i><span></span></p>
+    </div>
+    <div>
+      <h3>Anrufen · WhatsApp</h3>
+      <p><a class="js-tel js-tel-text" href="#bestellen"></a></p>
+      <p><a class="js-wa" href="#bestellen">WhatsApp schreiben</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <span class="serif" style="font-size:22px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">MAZAYA <span class="kufi" style="font-size:16px;letter-spacing:0;color:var(--gold)">مطعم مزايا</span></span>
+    <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · © <span id="yr"></span> Mazaya Gießen</span>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#bestellen" aria-label="Per WhatsApp bestellen"><svg><use href="#i-wa"/></svg><span>Bestellen</span></a>
+
+<script>
+{
+/* ===== Inhalte hier pflegen ===== */
+const WHATSAPP_NR = '4915210156764';       // ohne +, ohne führende 0
+const TELEFON_ANZEIGE = '01521 0156764';
+const TELEFON_LINK = '+4915210156764';
+const WA_TEXT = 'Salam, ich möchte gerne bestellen:';
+const ADRESSE = 'Bahnhofstraße 92, 35390 Gießen';
+const HOURS = [['Montag bis Sonntag','9–23 Uhr']];
+const OPEN = 9, CLOSE = 23; // für die Anzeige „Jetzt geöffnet“
+
+
+// [Name, Preis, Beschreibung, Menüpreis]
+const MENU = [
+  { id:'haehnchen', title:'Hähnchen', items:[
+    ['Ganzes Hähnchen Menü','13,90 €','2 × Brot, Pommes & Getränk'],
+    ['Halbes Hähnchen Menü','9,90 €','1 × Brot, Pommes & Getränk'],
+    ['Halbes Hähnchen Special Menü','10,90 €','Pommes & Getränk'],
+    ['Halbes Hähnchen Buffalo Menü','10,90 €','Pommes & Getränk'],
+    ['Hähnchen Rollo','6,00 €'],
+    ['Ganzes Hähnchen (einzeln)','9,90 €'],
+    ['Halbes Hähnchen (einzeln)','5,50 €'] ]},
+  { id:'shawarma', title:'Shawarma & Kebab', items:[
+    ['Shawarma Classic','4,50 €'],
+    ['Shawarma Double','6,50 €'],
+    ['Shawarma Potato','6,00 €'],
+    ['Shawarma Komplett','5,00 €','mit Salat, alles'],
+    ['Shawarma Steakrolle','8,50 €'],
+    ['Döner Kebab','8,50 €'] ]},
+  { id:'shawarma-teller', title:'Shawarma-Teller', feature:true, items:[
+    ['Arabischer Teller','8,50 €'],
+    ['Arabischer Teller Double','11,00 €'],
+    ['Medina Teller','10,90 €'],
+    ['Shawarma Platte','9,90 €'],
+    ['Shawarma 500 g','14,90 €'],
+    ['Shawarma 1 kg','28,00 €'],
+    ['Crispy Teller','9,90 €'],
+    ['Spicy Crispy Teller','9,90 €','Zinger'] ]},
+  { id:'grill', title:'Grillteller', items:[
+    ['Hähnchenspieß-Teller','10,90 €'],
+    ['Adana Teller','12,90 €'],
+    ['Mix Grillteller','19,90 €'],
+    ['Mexicano Teller','9,90 €'] ]},
+  { id:'sandwich', title:'Sandwich & Baguette', note:'Alle auch als Menü mit Pommes und Getränk für 10,90 €.', items:[
+    ['Mexicano','6,50 €'],
+    ['Crispy Chicken','6,30 €'],
+    ['Spicy Crispy Chicken','6,90 €'],
+    ['Batata Sandwich','4,50 €'],
+    ['Adana Rollo','7,90 €'],
+    ['Chicken Sub','7,00 €'] ]},
+  { id:'falafel', title:'Falafel', items:[
+    ['Falafel Roll Classic','5,00 €'],
+    ['Halloumi Falafel','6,50 €'],
+    ['Feta Falafel','6,50 €'],
+    ['Falafel Roll Deluxe','7,00 €'],
+    ['Mediterrano Falafel','6,50 €'],
+    ['Falafel Box','6,00 €'],
+    ['Falafel Teller','9,00 €'],
+    ['Falafel Bowl','8,90 €'],
+    ['Falafel Potato','7,00 €'],
+    ['Falafel Teller Deluxe','12,00 €'] ]},
+  { id:'burger', title:'Burger', note:'Alle Burger auch als Menü mit Pommes und Getränk.', heads:['Einzel','Menü'], items:[
+    ['Hamburger','5,90 €','','9,90 €'],
+    ['Cheeseburger','6,50 €','','10,50 €'],
+    ['Chili Cheese Burger','6,90 €','','10,90 €'],
+    ['Chicken Burger','5,00 €','','9,90 €'],
+    ['Double Cheeseburger','7,90 €','','13,90 €'] ]},
+  { id:'bowls', title:'Bowls & Salate', items:[
+    ['Shawarma Bowl','10,50 €'],
+    ['Fitness Bowl','8,00 €'],
+    ['Falafel Bowl','8,50 €'],
+    ['Tuna Salat Bowl','8,50 €'] ]},
+  { id:'wings', title:'Chicken Wings', note:'6 Stück pro Portion.', items:[
+    ['Chicken Wings Garlic','6,90 €'],
+    ['Chicken Wings Spicy','6,90 €'],
+    ['Chicken Wings Buffalo','6,90 €'] ]},
+  { id:'pizza', title:'Pizza', items:[
+    ['Pizza Margherita','5,90 €'],
+    ['Pizza Salami','6,90 €'],
+    ['Pizza Vegetarisch','6,90 €'],
+    ['Pizza Mexico',''],
+    ['Pizza Tonno',''] ]},
+  { id:'vorspeisen', title:'Salate & orientalische Vorspeisen', items:[
+    ['Taboulé','5,50 €'],
+    ['Fattoush','5,50 €'],
+    ['Hummus','3,90 €'],
+    ['Mutabbal','3,90 €'],
+    ['Baba Ghanoush','3,90 €'],
+    ['Coleslaw','2,90 €'] ]},
+  { id:'beilagen', title:'Beilagen', items:[
+    ['Pommes klein','3,50 €'],
+    ['Pommes groß','4,90 €'],
+    ['Chicken Nuggets – 6 Stück','4,90 €'],
+    ['Chicken Nuggets – 9 Stück','6,90 €'],
+    ['Currywurst mit Pommes','6,90 €'],
+    ['Mozzarella Sticks','5,00 €'],
+    ['Onion Rings','5,00 €'] ]},
+  { id:'suppen', title:'Suppen', items:[
+    ['Linsensuppe','3,90 €'],
+    ['Champignonsuppe','3,90 €'] ]}
+];
+/* ================================= */
+
+const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const $ = id => document.getElementById(id);
+
+
+
+/* Speisekarte */
+const item = ([name, price, desc, menu]) => `<div>
+  <div class="line"><strong>${esc(name)}</strong><span class="prices">${price ? `<span class="price">${esc(price)}</span>` : ''}${menu ? `<span class="price">${esc(menu)}</span>` : ''}</span></div>
+  ${desc ? `<div class="desc">${esc(desc)}</div>` : ''}</div>`;
+const sec = s => `<section class="sec" id="${esc(s.id)}">
+  <h3 class="serif">${esc(s.title)}</h3>
+  ${s.note ? `<p class="snote">${esc(s.note)}</p>` : ''}
+  ${s.heads ? `<div class="ph">${s.heads.map(h => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
+  <div class="items">${s.items.map(item).join('')}</div></section>`;
+$('catNav').innerHTML = [...MENU.filter(s => s.feature), ...MENU.filter(s => !s.feature)].map(s => `<a href="#${esc(s.id)}">${esc(s.title)}</a>`).join('');
+$('featureWrap').insertAdjacentHTML('beforeend', MENU.filter(s => s.feature).map(sec).join(''));
+$('menuCols').innerHTML = MENU.filter(s => !s.feature).map(sec).join('');
+[...$('menuCols').children].forEach((el, k) => { el.classList.add('rv'); el.style.setProperty('--d', 4 + Math.min(k, 6)); });
+$('hours').innerHTML = HOURS.map(([d, t]) => `<div class="line"><span>${esc(d)}</span><span style="white-space:nowrap">${esc(t)}</span></div>`).join('');
+
+/* Bestell-Links */
+document.querySelectorAll('.js-wa').forEach(a => {
+  a.href = `https://wa.me/${WHATSAPP_NR}?text=${encodeURIComponent(a.dataset.text || WA_TEXT)}`;
+  a.target = '_blank'; a.rel = 'noopener';
+});
+document.querySelectorAll('.js-tel').forEach(a => { a.href = 'tel:' + TELEFON_LINK; });
+document.querySelectorAll('.js-tel-text').forEach(el => { el.textContent = TELEFON_ANZEIGE; });
+$('mapLink').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Mazaya ' + ADRESSE);
+
+$('yr').textContent = new Date().getFullYear();
+
+/* Jetzt geöffnet (Uhrzeit in Gießen) */
+const berlinHour = () => {
+  const p = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+  return +p.find(x => x.type === 'hour').value + (+p.find(x => x.type === 'minute').value) / 60;
+};
+const setOpen = () => {
+  const h = berlinHour(), on = h >= OPEN && h < CLOSE;
+  document.querySelectorAll('.js-open').forEach(el => {
+    el.classList.toggle('on', on);
+    el.lastElementChild.textContent = on ? `Jetzt geöffnet · bis ${CLOSE} Uhr` : `Geschlossen · öffnet um ${OPEN} Uhr`;
+  });
+};
+setOpen(); setInterval(setOpen, 60000);
+
+/* Intro: Logo-Reveal, danach direkt zur Speisekarte */
+const intro = $('intro');
+const body = document.body;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let seen = false;
+try { seen = sessionStorage.getItem('mz-intro') === '1'; sessionStorage.setItem('mz-intro', '1'); } catch (e) {}
+const deepLink = location.hash && location.hash !== '#top' && location.hash !== '#karte';
+
+const toMenu = () => {
+  const h2 = document.querySelector('#karte h2');
+  const top = h2.getBoundingClientRect().top + scrollY - (document.querySelector('header').offsetHeight + 28);
+  window.scrollTo({ top, behavior: 'instant' });
+};
+const finish = () => {
+  intro.remove();
+  body.classList.remove('lock');
+  requestAnimationFrame(() => requestAnimationFrame(() => body.classList.remove('pre')));
+};
+
+if (deepLink) { finish(); }
+else if (reduce || seen || !intro.animate) {
+  body.classList.remove('lock');
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { toMenu(); finish(); });
+} else {
+  const E = 'cubic-bezier(.2,.8,.2,1)', EIO = 'cubic-bezier(.77,0,.18,1)';
+  const q = sel => intro.querySelector(sel);
+  const run = [];
+  const a = (el, kf, o) => { const an = el.animate(kf, { fill: 'forwards', easing: E, ...o }); run.push(an); return an; };
+  a(q('.iarch path'), [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 1100, easing: 'cubic-bezier(.65,0,.35,1)' });
+  a(q('.iar'), [{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 700, delay: 250 });
+  intro.querySelectorAll('.iname span').forEach((sp, k) => {
+    a(sp, [{ opacity: 0, transform: 'translateY(40%)' }, { opacity: 1, transform: 'none' }], { duration: 650, delay: 450 + k * 70 });
+    a(sp, [{ backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0' }], { duration: 1100, delay: 1150 + k * 45, easing: 'ease-in-out' });
+  });
+  a(q('.iline'), [{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: 700, delay: 1050 });
+  a(q('.icity'), [{ opacity: 0, letterSpacing: '.6em' }, { opacity: 1, letterSpacing: '.4em' }], { duration: 800, delay: 1150 });
+
+  let done = false;
+  const exit = () => {
+    if (done) return; done = true;
+    run.forEach(an => an.finish());
+    toMenu();
+    const out = { duration: 900, easing: EIO, fill: 'forwards' };
+    q('.ic').animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(1.06)' }], { duration: 500, easing: E, fill: 'forwards' });
+    q('.iskip').animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' });
+    q('.half.l').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-101%)' }], { ...out, delay: 250 });
+    q('.half.r').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(101%)' }], { ...out, delay: 250 })
+      .finished.then(finish);
+    setTimeout(() => body.classList.remove('pre'), 550);
+  };
+  const ready = document.fonts ? document.fonts.ready : Promise.resolve();
+  Promise.all([ready, new Promise(res => setTimeout(res, 2500))]).then(exit);
+  q('.iskip').addEventListener('click', exit);
+  intro.addEventListener('click', exit);
+  addEventListener('keydown', e => { if (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ') exit(); }, { once: true });
+}
+}
+</script>
+</body>
+</html>
