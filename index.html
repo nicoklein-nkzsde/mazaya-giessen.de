@@ -166,6 +166,27 @@ body.lock{overflow:hidden}
 .rv{transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0) * 70ms)}
 body.pre .rv{opacity:0;transform:translateY(28px)}
 
+/* Sprache */
+.lang{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:56px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--gold2);font:700 14px 'DM Sans',sans-serif;cursor:pointer}
+.lang:hover{border-color:var(--gold)}
+.lang[data-to=ar]{font:700 16px 'Reem Kufi',sans-serif}
+html[dir=rtl] body{font-family:'Tajawal','DM Sans',system-ui,sans-serif}
+html[dir=rtl] .serif:not(.latin){font-family:'Reem Kufi','Tajawal',sans-serif;font-weight:500;letter-spacing:0}
+html[dir=rtl] .line strong,html[dir=rtl] .card .n{letter-spacing:0}
+html[dir=rtl] .sig-head h2{line-height:1.3}
+html[dir=rtl] .menu>.wrap>h2,html[dir=rtl] .order h2,html[dir=rtl] .visit h2{line-height:1.25}
+html[dir=rtl] .hero p.lead,html[dir=rtl] .sig-head p,html[dir=rtl] .order p{font-size:18px;line-height:1.75}
+html[dir=rtl] .only-de{display:none}
+html[dir=rtl] .order .oshade{background:linear-gradient(270deg,rgba(11,10,8,.95) 0%,rgba(11,10,8,.85) 50%,rgba(11,10,8,.6) 100%)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.price,.card .p,.dish-info .p{direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .wa-float{right:auto;left:max(16px,env(safe-area-inset-left))}
+html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
+@media(min-width:641px){
+  html[dir=rtl] .hero .hbg{right:auto;left:0}
+  html[dir=rtl] .hero .hshade{background:linear-gradient(270deg,#0b0a08 0%,#0b0a08 34%,rgba(11,10,8,.55) 50%,rgba(11,10,8,.05) 72%,rgba(11,10,8,.25) 100%),linear-gradient(0deg,#0b0a08 0%,rgba(11,10,8,0) 28%),linear-gradient(180deg,rgba(11,10,8,.6) 0%,rgba(11,10,8,0) 20%)}
+}
+
 @media(max-width:860px){nav.main{order:3;width:100%;gap:18px}.sig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
   .cats-hero{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -198,7 +219,7 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
     <i class="iline"></i>
     <p class="icity">GIESSEN</p>
   </div>
-  <button class="iskip" type="button">Überspringen</button>
+  <button class="iskip" type="button" data-i18n="skip">Überspringen</button>
 </div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -209,16 +230,17 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
 
 <header>
   <div class="wrap hd">
-    <a class="logo" href="#top"><b>MAZAYA</b><span class="kufi">مطعم مزايا</span></a>
+    <a class="logo latin" href="#top"><b>MAZAYA</b><span class="kufi">مطعم مزايا</span></a>
     <nav class="main" aria-label="Hauptmenü">
-      <a href="#gerichte">Gerichte</a>
-      <a href="#karte">Speisekarte</a>
-      <a href="#bestellen">Bestellen</a>
-      <a href="#besuch">Anfahrt</a>
+      <a href="#gerichte" data-i18n="nav1">Gerichte</a>
+      <a href="#karte" data-i18n="nav2">Speisekarte</a>
+      <a href="#bestellen" data-i18n="nav3">Bestellen</a>
+      <a href="#besuch" data-i18n="nav4">Anfahrt</a>
     </nav>
     <div class="cta">
-      <a class="btn ghost sm js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg>Anrufen</a>
-      <a class="btn solid sm js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="lang" id="langBtn" type="button" data-to="ar" lang="ar" aria-label="العربية">عربي</button>
+      <a class="btn ghost sm js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg><span data-i18n="call">Anrufen</span></a>
+      <a class="btn solid sm js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg><span data-i18n="wa">WhatsApp</span></a>
     </div>
   </div>
 </header>
@@ -230,13 +252,13 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
   <div class="wrap in">
     <div class="txt">
       <p class="ar kufi">مطعم مزايا</p>
-      <h1 class="serif">MAZAYA</h1>
+      <h1 class="serif latin">MAZAYA</h1>
       <p class="city">GIESSEN · <span class="kufi">غيسن</span></p>
       <p class="open js-open"><i></i><span></span></p>
-      <p class="lead">Shawarma, Döner, Hähnchen vom Grill, Falafel, Burger und Pizza in der Bahnhofstraße 92, direkt am Gießener Bahnhof. Jetzt per WhatsApp oder Telefon vorbestellen, Liefern lassen auf Anfrage.</p>
+      <p class="lead" data-i18n="lead">Shawarma, Döner, Hähnchen vom Grill, Falafel, Burger und Pizza in der Bahnhofstraße 92, direkt am Gießener Bahnhof. Jetzt per WhatsApp oder Telefon vorbestellen, Liefern lassen auf Anfrage.</p>
       <div class="btns">
-        <a class="btn solid js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>Jetzt vorbestellen</a>
-        <a class="btn ghost" href="#karte">Zur Speisekarte</a>
+        <a class="btn solid js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg><span data-i18n="preorder">Jetzt vorbestellen</span></a>
+        <a class="btn ghost" href="#karte" data-i18n="tomenu">Zur Speisekarte</a>
       </div>
       <div class="cats-hero">
         <div><b>SHAWARMA</b><span class="kufi">شاورما</span></div>
@@ -251,40 +273,40 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
 <section class="sig" id="gerichte">
   <div class="wrap">
     <div class="sig-head">
-      <h2 class="serif">Frisch vom Spieß,<br><em>direkt auf den Teller.</em></h2>
-      <p>Teller, Rollen und Crispy Chicken aus unserer Küche in der Bahnhofstraße. Zum Mitnehmen oder liefern lassen auf Anfrage.</p>
+      <h2 class="serif" data-i18n-html="sigh">Frisch vom Spieß,<br><em>direkt auf den Teller.</em></h2>
+      <p data-i18n="sigp">Teller, Rollen und Crispy Chicken aus unserer Küche in der Bahnhofstraße. Zum Mitnehmen oder liefern lassen auf Anfrage.</p>
     </div>
     <div class="sig-grid">
       <figure class="card">
         <div class="ph"><img src="img/mazaya-arabischer-teller.jpg" alt="Arabischer Teller mit Shawarma-Rollen, Pommes und Knoblauchcreme" loading="lazy"></div>
-        <figcaption><span class="n serif">Arabischer Teller</span><span class="p">8,50 €</span></figcaption>
-        <p>Shawarma-Rollen in Stücken, Pommes, Knoblauchcreme, Pickles und Salat.</p>
+        <figcaption><span class="n serif" data-i18n="c1n">Arabischer Teller</span><span class="p">8,50 €</span></figcaption>
+        <p data-i18n="c1d">Shawarma-Rollen in Stücken, Pommes, Knoblauchcreme, Pickles und Salat.</p>
       </figure>
       <figure class="card">
         <div class="ph"><img src="img/mazaya-crispy-teller.jpg" alt="Crispy Teller mit knusprigem Hähnchen, Kartoffeln und Salat" loading="lazy"></div>
-        <figcaption><span class="n serif">Crispy Teller</span><span class="p">9,90 €</span></figcaption>
-        <p>Knuspriges Hähnchen mit Kartoffeln, Knoblauchcreme, Pickles und Salat.</p>
+        <figcaption><span class="n serif" data-i18n="c2n">Crispy Teller</span><span class="p">9,90 €</span></figcaption>
+        <p data-i18n="c2d">Knuspriges Hähnchen mit Kartoffeln, Knoblauchcreme, Pickles und Salat.</p>
       </figure>
       <figure class="card">
         <div class="ph"><img src="img/mazaya-mexicano.jpg" alt="Mexicano Teller mit getoastetem Fladenbrot, Salat und Knoblauchcreme" loading="lazy"></div>
-        <figcaption><span class="n serif">Mexicano Teller</span><span class="p">9,90 €</span></figcaption>
-        <p>Getoastetes Fladenbrot mit Hähnchen und Käse, dazu Knoblauchcreme, Krautsalat und Pickles.</p>
+        <figcaption><span class="n serif" data-i18n="c3n">Mexicano Teller</span><span class="p">9,90 €</span></figcaption>
+        <p data-i18n="c3d">Getoastetes Fladenbrot mit Hähnchen und Käse, dazu Knoblauchcreme, Krautsalat und Pickles.</p>
       </figure>
     </div>
-    <div class="more"><a class="btn ghost" href="#karte">Ganze Speisekarte ansehen →</a></div>
+    <div class="more"><a class="btn ghost" href="#karte" data-i18n="fullmenu">Ganze Speisekarte ansehen →</a></div>
   </div>
 </section>
 
 <section class="menu" id="karte">
   <div class="wrap">
-    <h2 class="serif rv" style="--d:0">Speisekarte</h2>
-    <p class="sub rv" style="--d:1">Alle Preise inkl. MwSt. Zum Mitnehmen vorbestellen oder liefern lassen auf Anfrage.</p>
+    <h2 class="serif rv" style="--d:0" data-i18n="nav2">Speisekarte</h2>
+    <p class="sub rv" style="--d:1" data-i18n="sub">Alle Preise inkl. MwSt. Zum Mitnehmen vorbestellen oder liefern lassen auf Anfrage.</p>
     <nav class="cats rv" style="--d:2" aria-label="Kategorien" id="catNav"></nav>
     <div class="feature rv" style="--d:3" id="featureWrap">
       <div class="pic"><div><img src="img/mazaya-arabischer-teller.jpg" alt="Arabischer Teller bei Mazaya" loading="lazy"></div></div>
     </div>
     <div class="cols" id="menuCols"></div>
-    <p class="note">Hinweis: Bei Fragen zu Allergenen und Zusatzstoffen wende dich bitte an unser Personal.</p>
+    <p class="note" data-i18n="note">Hinweis: Bei Fragen zu Allergenen und Zusatzstoffen wende dich bitte an unser Personal.</p>
   </div>
 </section>
 
@@ -293,19 +315,19 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
   <div class="oshade"></div>
   <div class="wrap in">
     <div class="t">
-      <h2 class="serif">Jetzt vorbestellen</h2>
-      <p>Schreib uns deine Bestellung per WhatsApp oder ruf an. Wir sagen dir, wann dein Essen fertig ist. Liefern lassen auf Anfrage.</p>
-      <p class="ar kufi">اطلب الآن · توصيل عند الطلب</p>
+      <h2 class="serif" data-i18n="preorder">Jetzt vorbestellen</h2>
+      <p data-i18n="orderp">Schreib uns deine Bestellung per WhatsApp oder ruf an. Wir sagen dir, wann dein Essen fertig ist. Liefern lassen auf Anfrage.</p>
+      <p class="ar kufi only-de">اطلب الآن · توصيل عند الطلب</p>
       <ol class="steps">
-        <li><b>1</b>Aus der Karte aussuchen</li>
-        <li><b>2</b>WhatsApp schicken oder anrufen</li>
-        <li><b>3</b>Abholen oder liefern lassen</li>
+        <li><b>1</b><span data-i18n="s1">Aus der Karte aussuchen</span></li>
+        <li><b>2</b><span data-i18n="s2">WhatsApp schicken oder anrufen</span></li>
+        <li><b>3</b><span data-i18n="s3">Abholen oder liefern lassen</span></li>
       </ol>
     </div>
     <div class="order-btns">
-      <a class="bignr js-tel js-tel-text" href="#bestellen"></a>
-      <a class="btn solid big js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg>Per WhatsApp bestellen</a>
-      <a class="btn ghost big js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg>Anrufen</a>
+      <a class="bignr js-tel js-tel-text ltr" href="#bestellen"></a>
+      <a class="btn solid big js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg><span data-i18n="orderwa">Per WhatsApp bestellen</span></a>
+      <a class="btn ghost big js-tel" href="#bestellen"><svg><use href="#i-tel"/></svg><span data-i18n="call">Anrufen</span></a>
     </div>
   </div>
 </section>
@@ -313,19 +335,19 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
 <section id="besuch">
   <div class="wrap visit">
     <div>
-      <h2 class="serif">Besuch uns</h2>
-      <p>Restaurant Mazaya<br>Bahnhofstraße 92<br>35390 Gießen<br><span style="color:var(--gold)">Direkt am Bahnhof</span></p>
-      <p style="margin-top:14px"><a class="btn ghost sm" id="mapLink" href="#besuch" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Route planen</a></p>
+      <h2 class="serif" data-i18n="visit">Besuch uns</h2>
+      <p><span data-i18n="rname">Restaurant Mazaya</span><br><span class="ltr">Bahnhofstraße 92</span><br><span class="ltr">35390 Gießen</span><br><span style="color:var(--gold)" data-i18n="station">Direkt am Bahnhof</span></p>
+      <p style="margin-top:14px"><a class="btn ghost sm" id="mapLink" href="#besuch" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-i18n="route">Route planen</span></a></p>
     </div>
     <div class="hrs">
-      <h3>Öffnungszeiten</h3>
+      <h3 data-i18n="hours">Öffnungszeiten</h3>
       <div id="hours"></div>
       <p class="open js-open"><i></i><span></span></p>
     </div>
     <div>
-      <h3>Anrufen · WhatsApp</h3>
-      <p><a class="js-tel js-tel-text" href="#bestellen"></a></p>
-      <p><a class="js-wa" href="#bestellen">WhatsApp schreiben</a></p>
+      <h3 data-i18n="callwa">Anrufen · WhatsApp</h3>
+      <p><a class="js-tel js-tel-text ltr" href="#bestellen"></a></p>
+      <p><a class="js-wa" href="#bestellen" data-i18n="wawrite">WhatsApp schreiben</a></p>
     </div>
   </div>
 </section>
@@ -333,12 +355,12 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
 
 <footer>
   <div class="wrap in">
-    <span class="serif" style="font-size:22px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">MAZAYA <span class="kufi" style="font-size:16px;letter-spacing:0;color:var(--gold)">مطعم مزايا</span></span>
+    <span class="serif latin" style="font-size:22px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">MAZAYA <span class="kufi" style="font-size:16px;letter-spacing:0;color:var(--gold)">مطعم مزايا</span></span>
     <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · © <span id="yr"></span> Mazaya Gießen</span>
   </div>
 </footer>
 
-<a class="wa-float js-wa" href="#bestellen" aria-label="Per WhatsApp bestellen"><svg><use href="#i-wa"/></svg><span>Bestellen</span></a>
+<a class="wa-float js-wa" href="#bestellen" aria-label="Per WhatsApp bestellen" data-i18n-aria="orderwa"><svg><use href="#i-wa"/></svg><span data-i18n="nav3">Bestellen</span></a>
 
 <script>
 {
@@ -346,9 +368,9 @@ body.pre .rv{opacity:0;transform:translateY(28px)}
 const WHATSAPP_NR = '4915210156764';       // ohne +, ohne führende 0
 const TELEFON_ANZEIGE = '01521 0156764';
 const TELEFON_LINK = '+4915210156764';
-const WA_TEXT = 'Salam, ich möchte gerne bestellen:';
+const WA_TEXT = { de: 'Salam, ich möchte gerne bestellen:', ar: 'السلام عليكم، أريد أن أطلب:' };
 const ADRESSE = 'Bahnhofstraße 92, 35390 Gießen';
-const HOURS = [['Montag bis Sonntag','9–23 Uhr']];
+const HOURS = { de: [['Montag bis Sonntag','9–23 Uhr']], ar: [['من الاثنين إلى الأحد','9:00 – 23:00']] };
 const OPEN = 9, CLOSE = 23; // für die Anzeige „Jetzt geöffnet“
 
 
@@ -441,6 +463,58 @@ const MENU = [
     ['Linsensuppe','3,90 €'],
     ['Champignonsuppe','3,90 €'] ]}
 ];
+
+/* ===== Arabische Übersetzungen ===== */
+const T = {
+  de: {},
+  ar: {
+    skip:'تخطي', nav1:'الأطباق', nav2:'قائمة الطعام', nav3:'اطلب', nav4:'الموقع',
+    call:'اتصل بنا', wa:'واتساب',
+    lead:'شاورما، دونر، دجاج مشوي، فلافل، برغر وبيتزا في Bahnhofstraße 92، بجانب محطة قطار غيسن مباشرة. اطلب مسبقاً عبر واتساب أو الهاتف، والتوصيل حسب الطلب.',
+    preorder:'اطلب الآن', tomenu:'قائمة الطعام',
+    sigh:'طازج من السيخ،<br><em>مباشرة إلى صحنك.</em>',
+    sigp:'صحون ورولات وكرسبي تشيكن من مطبخنا في Bahnhofstraße. سفري أو توصيل حسب الطلب.',
+    c1n:'صحن عربي', c1d:'رولات شاورما مقطّعة، بطاطا مقلية، ثومية، مخللات وسلطة.',
+    c2n:'صحن كرسبي', c2d:'دجاج مقرمش مع بطاطا، ثومية، مخللات وسلطة.',
+    c3n:'صحن مكسيكانو', c3d:'خبز محمّص بالدجاج والجبنة، مع ثومية وسلطة ملفوف ومخللات.',
+    fullmenu:'عرض قائمة الطعام كاملة ←',
+    sub:'جميع الأسعار شاملة ضريبة القيمة المضافة. اطلب مسبقاً للاستلام، أو التوصيل حسب الطلب.',
+    note:'ملاحظة: لأي استفسار عن مسببات الحساسية والمواد المضافة، يرجى التوجه إلى موظفينا.',
+    orderp:'أرسل لنا طلبك عبر واتساب أو اتصل بنا، وسنخبرك متى يكون طعامك جاهزاً. التوصيل حسب الطلب.',
+    s1:'اختر من القائمة', s2:'أرسل واتساب أو اتصل', s3:'استلم طلبك أو اطلب التوصيل',
+    orderwa:'اطلب عبر واتساب', visit:'زورونا', rname:'مطعم مزايا', station:'بجانب المحطة مباشرة',
+    route:'الاتجاهات', hours:'ساعات العمل', callwa:'اتصال · واتساب', wawrite:'راسلنا على واتساب',
+    openOn:'مفتوح الآن · حتى الساعة 23:00', openOff:'مغلق الآن · نفتح الساعة 9:00'
+  }
+};
+const MENU_AR = {
+  titles:{ haehnchen:'الدجاج', shawarma:'شاورما وكباب', 'shawarma-teller':'صحون الشاورما', grill:'صحون المشاوي', sandwich:'سندويشات وباغيت', falafel:'فلافل', burger:'برغر', bowls:'بول وسلطات', wings:'أجنحة الدجاج', pizza:'بيتزا', vorspeisen:'سلطات ومقبلات شرقية', beilagen:'أطباق جانبية', suppen:'شوربات' },
+  notes:{ sandwich:'جميعها متوفرة كوجبة مع بطاطا مقلية ومشروب بسعر 10,90 €.', burger:'جميع أنواع البرغر متوفرة كوجبة مع بطاطا مقلية ومشروب.', wings:'6 قطع في الحصة.' },
+  heads:{ burger:['منفرد','وجبة'] },
+  items:{
+    'Ganzes Hähnchen Menü':['وجبة دجاجة كاملة','خبزتان، بطاطا مقلية ومشروب'],
+    'Halbes Hähnchen Menü':['وجبة نصف دجاجة','خبزة، بطاطا مقلية ومشروب'],
+    'Halbes Hähnchen Special Menü':['وجبة نصف دجاجة سبيشل','بطاطا مقلية ومشروب'],
+    'Halbes Hähnchen Buffalo Menü':['وجبة نصف دجاجة بافلو','بطاطا مقلية ومشروب'],
+    'Hähnchen Rollo':['رول دجاج'], 'Ganzes Hähnchen (einzeln)':['دجاجة كاملة فقط'], 'Halbes Hähnchen (einzeln)':['نصف دجاجة فقط'],
+    'Shawarma Classic':['شاورما كلاسيك'], 'Shawarma Double':['شاورما دبل'], 'Shawarma Potato':['شاورما بطاطا'],
+    'Shawarma Komplett':['شاورما كومبليت','مع السلطة وكل الإضافات'], 'Shawarma Steakrolle':['رول شاورما ستيك'], 'Döner Kebab':['دونر كباب'],
+    'Arabischer Teller':['صحن عربي'], 'Arabischer Teller Double':['صحن عربي دبل'], 'Medina Teller':['صحن مدينة'], 'Shawarma Platte':['صحن شاورما'],
+    'Shawarma 500 g':['شاورما 500 غرام'], 'Shawarma 1 kg':['شاورما 1 كيلو'], 'Crispy Teller':['صحن كرسبي'], 'Spicy Crispy Teller':['صحن كرسبي حار','زنجر'],
+    'Hähnchenspieß-Teller':['صحن شيش طاووق'], 'Adana Teller':['صحن أضنة'], 'Mix Grillteller':['صحن مشاوي مشكّلة'], 'Mexicano Teller':['صحن مكسيكانو'],
+    'Mexicano':['مكسيكانو'], 'Crispy Chicken':['كرسبي تشيكن'], 'Spicy Crispy Chicken':['كرسبي تشيكن حار'], 'Batata Sandwich':['سندويشة بطاطا'], 'Adana Rollo':['رول أضنة'], 'Chicken Sub':['تشيكن سب'],
+    'Falafel Roll Classic':['رول فلافل كلاسيك'], 'Halloumi Falafel':['فلافل حلّومي'], 'Feta Falafel':['فلافل فيتا'], 'Falafel Roll Deluxe':['رول فلافل ديلوكس'], 'Mediterrano Falafel':['فلافل ميديترانو'],
+    'Falafel Box':['علبة فلافل'], 'Falafel Teller':['صحن فلافل'], 'Falafel Bowl':['بول فلافل'], 'Falafel Potato':['فلافل بطاطا'], 'Falafel Teller Deluxe':['صحن فلافل ديلوكس'],
+    'Hamburger':['هامبرغر'], 'Cheeseburger':['تشيز برغر'], 'Chili Cheese Burger':['تشيلي تشيز برغر'], 'Chicken Burger':['برغر دجاج'], 'Double Cheeseburger':['دبل تشيز برغر'],
+    'Shawarma Bowl':['بول شاورما'], 'Fitness Bowl':['فيتنس بول'], 'Tuna Salat Bowl':['بول سلطة تونة'],
+    'Chicken Wings Garlic':['أجنحة دجاج بالثوم'], 'Chicken Wings Spicy':['أجنحة دجاج حارة'], 'Chicken Wings Buffalo':['أجنحة دجاج بافلو'],
+    'Pizza Margherita':['بيتزا مارغريتا'], 'Pizza Salami':['بيتزا سلامي'], 'Pizza Vegetarisch':['بيتزا نباتية'], 'Pizza Mexico':['بيتزا مكسيكو'], 'Pizza Tonno':['بيتزا تونة'],
+    'Taboulé':['تبولة'], 'Fattoush':['فتوش'], 'Hummus':['حمّص'], 'Mutabbal':['متبّل'], 'Baba Ghanoush':['بابا غنوج'], 'Coleslaw':['كول سلو'],
+    'Pommes klein':['بطاطا مقلية صغيرة'], 'Pommes groß':['بطاطا مقلية كبيرة'], 'Chicken Nuggets – 6 Stück':['ناغتس دجاج – 6 قطع'], 'Chicken Nuggets – 9 Stück':['ناغتس دجاج – 9 قطع'],
+    'Currywurst mit Pommes':['كاري فورست مع بطاطا مقلية'], 'Mozzarella Sticks':['أصابع موزاريلا'], 'Onion Rings':['حلقات البصل'],
+    'Linsensuppe':['شوربة عدس'], 'Champignonsuppe':['شوربة فطر']
+  }
+};
 /* ================================= */
 
 const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -449,23 +523,35 @@ const $ = id => document.getElementById(id);
 
 
 /* Speisekarte */
-const item = ([name, price, desc, menu]) => `<div>
-  <div class="line"><strong>${esc(name)}</strong><span class="prices">${price ? `<span class="price">${esc(price)}</span>` : ''}${menu ? `<span class="price">${esc(menu)}</span>` : ''}</span></div>
-  ${desc ? `<div class="desc">${esc(desc)}</div>` : ''}</div>`;
-const sec = s => `<section class="sec" id="${esc(s.id)}">
-  <h3 class="serif">${esc(s.title)}</h3>
-  ${s.note ? `<p class="snote">${esc(s.note)}</p>` : ''}
-  ${s.heads ? `<div class="ph">${s.heads.map(h => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
+let LANG = 'de';
+const L = (de, ar) => LANG === 'ar' && ar ? ar : de;
+const item = ([name, price, desc, menu]) => {
+  const a = MENU_AR.items[name] || [];
+  return `<div>
+  <div class="line"><strong>${esc(L(name, a[0]))}</strong><span class="prices">${price ? `<span class="price">${esc(price)}</span>` : ''}${menu ? `<span class="price">${esc(menu)}</span>` : ''}</span></div>
+  ${desc ? `<div class="desc">${esc(L(desc, a[1]))}</div>` : ''}</div>`;
+};
+const secTitle = s => L(s.title, MENU_AR.titles[s.id]);
+const sec = s => {
+  const note = L(s.note, MENU_AR.notes[s.id]), heads = LANG === 'ar' && MENU_AR.heads[s.id] ? MENU_AR.heads[s.id] : s.heads;
+  return `<section class="sec" id="${esc(s.id)}">
+  <h3 class="serif">${esc(secTitle(s))}</h3>
+  ${note ? `<p class="snote">${esc(note)}</p>` : ''}
+  ${heads ? `<div class="ph">${heads.map(h => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
   <div class="items">${s.items.map(item).join('')}</div></section>`;
-$('catNav').innerHTML = [...MENU.filter(s => s.feature), ...MENU.filter(s => !s.feature)].map(s => `<a href="#${esc(s.id)}">${esc(s.title)}</a>`).join('');
-$('featureWrap').insertAdjacentHTML('beforeend', MENU.filter(s => s.feature).map(sec).join(''));
-$('menuCols').innerHTML = MENU.filter(s => !s.feature).map(sec).join('');
-[...$('menuCols').children].forEach((el, k) => { el.classList.add('rv'); el.style.setProperty('--d', 4 + Math.min(k, 6)); });
-$('hours').innerHTML = HOURS.map(([d, t]) => `<div class="line"><span>${esc(d)}</span><span style="white-space:nowrap">${esc(t)}</span></div>`).join('');
+};
+const renderMenu = () => {
+  $('catNav').innerHTML = [...MENU.filter(s => s.feature), ...MENU.filter(s => !s.feature)].map(s => `<a href="#${esc(s.id)}">${esc(secTitle(s))}</a>`).join('');
+  $('featureWrap').querySelectorAll('.sec').forEach(el => el.remove());
+  $('featureWrap').insertAdjacentHTML('beforeend', MENU.filter(s => s.feature).map(sec).join(''));
+  $('menuCols').innerHTML = MENU.filter(s => !s.feature).map(sec).join('');
+  [...$('menuCols').children].forEach((el, k) => { el.classList.add('rv'); el.style.setProperty('--d', 4 + Math.min(k, 6)); });
+  $('hours').innerHTML = HOURS[LANG].map(([d, t]) => `<div class="line"><span>${esc(d)}</span><span class="ltr" style="white-space:nowrap">${esc(t)}</span></div>`).join('');
+};
 
 /* Bestell-Links */
-document.querySelectorAll('.js-wa').forEach(a => {
-  a.href = `https://wa.me/${WHATSAPP_NR}?text=${encodeURIComponent(a.dataset.text || WA_TEXT)}`;
+const setWa = () => document.querySelectorAll('.js-wa').forEach(a => {
+  a.href = `https://wa.me/${WHATSAPP_NR}?text=${encodeURIComponent(WA_TEXT[LANG])}`;
   a.target = '_blank'; a.rel = 'noopener';
 });
 document.querySelectorAll('.js-tel').forEach(a => { a.href = 'tel:' + TELEFON_LINK; });
@@ -483,10 +569,33 @@ const setOpen = () => {
   const h = berlinHour(), on = h >= OPEN && h < CLOSE;
   document.querySelectorAll('.js-open').forEach(el => {
     el.classList.toggle('on', on);
-    el.lastElementChild.textContent = on ? `Jetzt geöffnet · bis ${CLOSE} Uhr` : `Geschlossen · öffnet um ${OPEN} Uhr`;
+    el.lastElementChild.textContent = LANG === 'ar' ? (on ? T.ar.openOn : T.ar.openOff) : (on ? `Jetzt geöffnet · bis ${CLOSE} Uhr` : `Geschlossen · öffnet um ${OPEN} Uhr`);
   });
 };
-setOpen(); setInterval(setOpen, 60000);
+
+/* Sprache umschalten */
+document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(el => { el.dataset.de = el.dataset.i18nHtml ? el.innerHTML : el.textContent; });
+document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.dataset.deAria = el.getAttribute('aria-label'); });
+const setLang = (lang, save) => {
+  LANG = lang === 'ar' ? 'ar' : 'de';
+  const root = document.documentElement;
+  root.lang = LANG; root.dir = LANG === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = LANG === 'ar' ? (T.ar[el.dataset.i18n] || el.dataset.de) : el.dataset.de; });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = LANG === 'ar' ? (T.ar[el.dataset.i18nHtml] || el.dataset.de) : el.dataset.de; });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', LANG === 'ar' ? T.ar[el.dataset.i18nAria] : el.dataset.deAria); });
+  const b = $('langBtn');
+  b.dataset.to = LANG === 'ar' ? 'de' : 'ar';
+  b.textContent = LANG === 'ar' ? 'DE' : 'عربي';
+  b.lang = LANG === 'ar' ? 'de' : 'ar';
+  b.setAttribute('aria-label', LANG === 'ar' ? 'Deutsch' : 'العربية');
+  renderMenu(); setWa(); setOpen();
+  if (save) { try { localStorage.setItem('mz-lang', LANG); } catch (e) {} }
+};
+let startLang = 'de';
+try { startLang = localStorage.getItem('mz-lang') || ((navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'de'); } catch (e) {}
+setLang(startLang, false);
+$('langBtn').addEventListener('click', () => setLang($('langBtn').dataset.to, true));
+setInterval(setOpen, 60000);
 
 /* Intro: Logo-Reveal, danach direkt zur Speisekarte */
 const intro = $('intro');
