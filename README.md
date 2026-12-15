@@ -44,7 +44,7 @@ Fotos liegen in `img/`. Neue Fotos mit **gleichem Dateinamen** hochladen, dann w
 
 ## Vor dem Livegang
 
-- [ ] `impressum.html` + `datenschutz.html`: Angaben sind vorläufig (Inhaber, E-Mail info@mazaya-giessen.de). W-IdNr. / USt-IdNr. ergänzen, sobald vorhanden
+- [ ] `impressum.html` + `datenschutz.html`: Angaben sind vorläufig (Inhaber; E-Mail mazayagiessen@gmail.com ist echt). W-IdNr. / USt-IdNr. ergänzen, sobald vorhanden
 - [ ] Preise für Pizza Mexico und Pizza Tonno ergänzen
 - [ ] Preis Falafel Bowl klären (Karte: 8,90 € und 8,50 €)
 
