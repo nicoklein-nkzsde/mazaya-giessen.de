@@ -190,6 +190,45 @@ body.lock{overflow:hidden}
 .rv{transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0) * 70ms)}
 body.pre .rv{opacity:0;transform:translateY(28px)}
 
+/* Hintergrund-Leben */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(900px 600px at 85% 10%,rgba(201,162,74,.07),transparent 70%),radial-gradient(800px 600px at 10% 90%,rgba(201,162,74,.05),transparent 70%),#0b0a08}
+.bgfx::before{content:"";position:absolute;inset:-96px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23c9a24a' stroke-width='.8'%3E%3Crect x='28' y='28' width='40' height='40'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='7'/%3E%3Cpath d='M0 48h14M82 48h14M48 0v14M48 82v14'/%3E%3C/g%3E%3C/svg%3E") 0 0/96px 96px;opacity:.08;animation:drift 80s linear infinite}
+@keyframes drift{to{transform:translate(96px,96px)}}
+html{background:#0b0a08}
+body{background:transparent}
+.order,.hero{background-color:#0b0a08}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;padding:0 16px}
+.orn i{display:block;width:min(120px,22vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn i:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+.orn b{display:block;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='%23c9a24a'%3E%3Crect x='5' y='5' width='10' height='10'/%3E%3Crect x='5' y='5' width='10' height='10' transform='rotate(45 10 10)'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;animation:spin 40s linear infinite}
+.sig,.menu,#besuch{position:relative;overflow-x:clip}
+.sig .wrap,.menu .wrap,#besuch .wrap{position:relative}
+.bstar{position:absolute;pointer-events:none;opacity:.07;width:min(720px,120vw);aspect-ratio:1}
+.bstar g{transform-origin:50% 50%;animation:spin 140s linear infinite}
+.bstar path,.bstar circle{fill:none;stroke:var(--gold);stroke-width:1;vector-effect:non-scaling-stroke}
+.sig .bstar{right:-260px;top:-120px}
+.menu .bstar{left:-300px;top:40%}
+#besuch .bstar{right:-320px;top:-200px;width:min(560px,100vw)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mlamps{position:absolute;top:-72px;right:max(5vw,16px);width:130px;height:130px;pointer-events:none}
+.mlamps .sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 5.5s ease-in-out infinite alternate}
+.mlamps .sway.b{animation-duration:6.8s;animation-delay:-2s}
+.mlamps .glow{animation:glow 2.8s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes glow{from{opacity:.35}to{opacity:.85}}
+html[dir=rtl] .mlamps{right:auto;left:max(5vw,16px)}
+.sec h3{display:flex;align-items:center;gap:12px}
+.sec h3::before{content:"";flex:none;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='%23c9a24a'%3E%3Crect x='5' y='5' width='10' height='10'/%3E%3Crect x='5' y='5' width='10' height='10' transform='rotate(45 10 10)'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.9}
+.dots{flex:1 1 24px;min-width:24px;align-self:flex-end;margin-bottom:7px;border-bottom:1px dotted rgba(201,162,74,.38)}
+.line strong{flex:0 1 auto}
+.sec{border-top:0;padding-top:0}
+.cols>.sec{background:linear-gradient(180deg,rgba(201,162,74,.045),rgba(201,162,74,0) 60%);border:1px solid rgba(201,162,74,.14);border-radius:22px;padding:28px 28px 26px}
+.card .ph{box-shadow:0 0 0 rgba(201,162,74,0);transition:box-shadow .6s}
+.card:hover .ph{box-shadow:0 0 40px rgba(201,162,74,.18)}
+.feature .pic>div{box-shadow:0 30px 60px rgba(0,0,0,.5)}
+@media(max-width:640px){.mlamps{width:92px;height:92px}.cols>.sec{padding:22px 18px}}
+@media(prefers-reduced-motion:reduce){.bgfx::before,.bstar g,.orn b,.mlamps .sway,.mlamps .glow{animation:none}}
+
 /* Sprache */
 .lang{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:56px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--gold2);font:700 14px 'DM Sans',sans-serif;cursor:pointer}
 .lang:hover{border-color:var(--gold)}
@@ -284,6 +323,7 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
   </div>
 </header>
 
+<div class="bgfx" aria-hidden="true"></div>
 <main>
 <section class="hero" id="top">
   <img class="hbg" src="img/mazaya-mexicano.jpg" alt="" fetchpriority="high">
@@ -310,6 +350,7 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
 </section>
 
 <section class="sig" id="gerichte">
+  <svg class="bstar" viewBox="0 0 400 400" aria-hidden="true"><g><path d="M100 100h200v200H100Z"/><path d="M200 59.4 340.6 200 200 340.6 59.4 200Z"/><circle cx="200" cy="200" r="72"/><circle cx="200" cy="200" r="178" stroke-dasharray="2 10"/></g></svg>
   <div class="wrap">
     <div class="sig-head">
       <h2 class="serif" data-i18n-html="sigh">Frisch vom Spieß,<br><em>direkt auf den Teller.</em></h2>
@@ -332,12 +373,15 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
         <p data-i18n="c3d">Getoastetes Fladenbrot mit Hähnchen und Käse, dazu Knoblauchcreme, Krautsalat und Pickles.</p>
       </figure>
     </div>
+    <div class="orn" aria-hidden="true"><i></i><b></b><i></i></div>
     <div class="more"><a class="btn ghost" href="#karte" data-i18n="fullmenu">Ganze Speisekarte ansehen →</a></div>
   </div>
 </section>
 
 <section class="menu" id="karte">
+  <svg class="bstar" viewBox="0 0 400 400" aria-hidden="true"><g><path d="M100 100h200v200H100Z"/><path d="M200 59.4 340.6 200 200 340.6 59.4 200Z"/><circle cx="200" cy="200" r="72"/><circle cx="200" cy="200" r="178" stroke-dasharray="2 10"/></g></svg>
   <div class="wrap">
+    <svg class="mlamps" viewBox="0 0 170 170" aria-hidden="true"><defs><radialGradient id="mlg"><stop offset="0" stop-color="#e6c97a" stop-opacity=".35"/><stop offset="1" stop-color="#e6c97a" stop-opacity="0"/></radialGradient></defs><g transform="translate(45 0)"><g class="sway a"><path d="M0 0V45" stroke="#c9a24a" stroke-width="1.2"/><g transform="translate(0 45)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle r="40" fill="url(#mlg)" transform="translate(0 25)" class="glow"/></g></g></g><g transform="translate(125 0)"><g class="sway b"><path d="M0 0V95" stroke="#c9a24a" stroke-width="1.2"/><g transform="translate(0 95)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle r="40" fill="url(#mlg)" transform="translate(0 25)" class="glow"/></g></g></g></svg>
     <h2 class="serif rv" style="--d:0" data-i18n="nav2">Speisekarte</h2>
     <p class="sub rv" style="--d:1" data-i18n="sub">Alle Preise inkl. MwSt. Zum Mitnehmen vorbestellen oder liefern lassen auf Anfrage.</p>
     <nav class="cats rv" style="--d:2" aria-label="Kategorien" id="catNav"></nav>
@@ -372,6 +416,8 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
 </section>
 
 <section id="besuch">
+  <svg class="bstar" viewBox="0 0 400 400" aria-hidden="true"><g><path d="M100 100h200v200H100Z"/><path d="M200 59.4 340.6 200 200 340.6 59.4 200Z"/><circle cx="200" cy="200" r="72"/><circle cx="200" cy="200" r="178" stroke-dasharray="2 10"/></g></svg>
+  <div class="orn" aria-hidden="true"><i></i><b></b><i></i></div>
   <div class="wrap visit">
     <div>
       <h2 class="serif" data-i18n="visit">Besuch uns</h2>
@@ -568,7 +614,7 @@ const L = (de, ar) => LANG === 'ar' && ar ? ar : de;
 const item = ([name, price, desc, menu]) => {
   const a = MENU_AR.items[name] || [];
   return `<div>
-  <div class="line"><strong>${esc(L(name, a[0]))}</strong><span class="prices">${price ? `<span class="price">${esc(price)}</span>` : ''}${menu ? `<span class="price">${esc(menu)}</span>` : ''}</span></div>
+  <div class="line"><strong>${esc(L(name, a[0]))}</strong><span class="dots"></span><span class="prices">${price ? `<span class="price">${esc(price)}</span>` : ''}${menu ? `<span class="price">${esc(menu)}</span>` : ''}</span></div>
   ${desc ? `<div class="desc">${esc(L(desc, a[1]))}</div>` : ''}</div>`;
 };
 const secTitle = s => L(s.title, MENU_AR.titles[s.id]);
