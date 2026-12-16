@@ -687,12 +687,11 @@ setInterval(setOpen, 60000);
 const intro = $('intro');
 const body = document.body;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let seen = false;
-try { seen = sessionStorage.getItem('mz-intro') === '1'; sessionStorage.setItem('mz-intro', '1'); } catch (e) {}
 const deepLink = location.hash && location.hash !== '#top' && location.hash !== '#karte';
 
 const toMenu = () => {
-  const h2 = document.querySelector('#karte h2');
+  let h2 = document.querySelector('#karte h2');
+  if (deepLink) { try { h2 = document.querySelector(location.hash) || h2; } catch (e) {} }
   const top = h2.getBoundingClientRect().top + scrollY - (document.querySelector('header').offsetHeight + 28);
   window.scrollTo({ top, behavior: 'instant' });
 };
@@ -702,8 +701,7 @@ const finish = () => {
   requestAnimationFrame(() => requestAnimationFrame(() => body.classList.remove('pre')));
 };
 
-if (deepLink) { finish(); }
-else if (reduce || seen || !intro.animate) {
+if (reduce || !intro.animate) {
   body.classList.remove('lock');
   (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { toMenu(); finish(); });
 } else {
