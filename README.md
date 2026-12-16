@@ -39,6 +39,7 @@ Alles in `index.html`, ganz unten im `<script>` unter **„Inhalte hier pflegen�
 | Telefon / WhatsApp | `WHATSAPP_NR`, `TELEFON_ANZEIGE`, `TELEFON_LINK` |
 | Öffnungszeiten | `HOURS` und `OPEN` / `CLOSE` |
 | Speisekarte & Preise | `MENU` |
+| Festtags-Design | `FEST` (`auto`, `ramadan`, `eid-fitr`, `eid-adha`, `neujahr`, `aus`) |
 
 Fotos liegen in `img/`. Neue Fotos mit **gleichem Dateinamen** hochladen, dann werden sie automatisch übernommen.
 
@@ -53,3 +54,10 @@ Fotos liegen in `img/`. Neue Fotos mit **gleichem Dateinamen** hochladen, dann w
 - Schriften (Cormorant Garamond, Reem Kufi, DM Sans) liegen lokal in `fonts/` – keine Verbindung zu Google Fonts (DSGVO).
 - Keine Cookies, kein Tracking.
 - Intro-Animation läuft einmal pro Besuch; bei „Bewegung reduzieren“ im Betriebssystem wird sie übersprungen.
+
+## Festtags-Design
+
+Läuft automatisch nach dem islamischen Kalender (Umm al-Qura):
+Ramadan (ganzer Monat, mit Iftar-Zeit für Gießen), Eid al-Fitr (1.–3. Schawwal), Eid al-Adha (10.–13. Dhu l-Hiddscha), islamisches Neujahr (1.–2. Muharram).
+Vorschau jederzeit: `https://mazaya-giessen.de/?fest=ramadan` (auch `eid-fitr`, `eid-adha`, `neujahr`).
+Weicht der Beginn in Deutschland wegen der Mondsichtung um einen Tag ab, kurz `FEST` fest einstellen.

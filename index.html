@@ -229,6 +229,24 @@ html[dir=rtl] .mlamps{right:auto;left:max(5vw,16px)}
 @media(max-width:640px){.mlamps{width:92px;height:92px}.cols>.sec{padding:22px 18px}}
 @media(prefers-reduced-motion:reduce){.bgfx::before,.bstar g,.orn b,.mlamps .sway,.mlamps .glow{animation:none}}
 
+/* Festtage (Ramadan, Eid, Neujahr) */
+.festbar,.festhero,#intro .icres,#intro .igreet{display:none}
+html[data-fest] .festbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:9px 16px;background:linear-gradient(90deg,rgba(160,122,44,.25),rgba(230,201,122,.28),rgba(160,122,44,.25));border-top:1px solid rgba(201,162,74,.35);color:var(--ink);font-size:14px;text-align:center}
+.festbar svg{width:18px;height:18px;flex:none}
+.festbar b{color:var(--gold2)}
+html[data-fest] .festhero{display:inline-flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 16px 8px 10px;border:1px solid rgba(201,162,74,.45);border-radius:999px;background:rgba(11,10,8,.55);backdrop-filter:blur(6px);color:var(--gold2);font-weight:700}
+.festhero svg{width:26px;height:26px}
+html[data-fest] #intro .icres{display:block;position:absolute;left:50%;top:-6%;width:clamp(64px,14vw,96px);translate:-50% 0;opacity:0;filter:drop-shadow(0 0 18px rgba(230,201,122,.45))}
+html[data-fest] #intro .igreet{display:block;margin:14px 0 0;font:600 clamp(22px,5vw,30px)/1.2 'Cormorant Garamond',serif;color:var(--gold2);opacity:0}
+html[data-fest][lang=ar] #intro .igreet{font-family:'Reem Kufi',sans-serif}
+.twk{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff3cf;box-shadow:0 0 6px #e6c97a;pointer-events:none;animation:twinkle ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.08;transform:scale(.6)}to{opacity:.95;transform:scale(1.2)}}
+html[data-fest=ramadan] .bgfx{background:radial-gradient(1100px 700px at 70% 0%,rgba(46,64,120,.28),transparent 70%),radial-gradient(900px 600px at 85% 10%,rgba(201,162,74,.08),transparent 70%),radial-gradient(800px 600px at 10% 90%,rgba(201,162,74,.05),transparent 70%),#0b0a08}
+html[data-fest=ramadan] #intro .half{background:linear-gradient(180deg,#0d1020,#0b0a08 70%)}
+html[data-fest^=eid] .bgfx{background:radial-gradient(900px 600px at 50% 0%,rgba(230,201,122,.14),transparent 70%),radial-gradient(800px 600px at 10% 90%,rgba(201,162,74,.07),transparent 70%),#0b0a08}
+html[data-fest] .mlamps .glow,html[data-fest] #intro .ideco .glow{animation-duration:1.8s}
+@media(prefers-reduced-motion:reduce){.twk{animation:none;opacity:.5}}
+
 /* Sprache */
 .lang{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:56px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--gold2);font:700 14px 'DM Sans',sans-serif;cursor:pointer}
 .lang:hover{border-color:var(--gold)}
@@ -286,11 +304,13 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
     <g transform="translate(270 0)"><g class="sway a"><path class="str" pathLength="1" d="M0 0V250"/><g class="lamp" transform="translate(0 250)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle cy="0" r="40" fill="url(#lglow)" transform="translate(0 25)" class="glow"/></g></g></g><g transform="translate(400 0)"><g class="sway b"><path class="str" pathLength="1" d="M0 0V150"/><g class="lamp" transform="translate(0 150)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle cy="0" r="40" fill="url(#lglow)" transform="translate(0 25)" class="glow"/></g></g></g><g transform="translate(1200 0)"><g class="sway a"><path class="str" pathLength="1" d="M0 0V190"/><g class="lamp" transform="translate(0 190)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle cy="0" r="40" fill="url(#lglow)" transform="translate(0 25)" class="glow"/></g></g></g><g transform="translate(1330 0)"><g class="sway b"><path class="str" pathLength="1" d="M0 0V280"/><g class="lamp" transform="translate(0 280)"><path d="M-6 0h12l-3 8h-6Z" fill="#c9a24a"/><path d="M-16 8h32l-6 34h-20Z" fill="none" stroke="#c9a24a" stroke-width="1.6"/><path d="M-10 14h20l-4 22h-12Z" fill="#e6c97a" class="glow"/><path d="M-10 42h20l-10 14Z" fill="#c9a24a"/><circle cy="0" r="40" fill="url(#lglow)" transform="translate(0 25)" class="glow"/></g></g></g>
   </svg>
   <div class="ic">
+    <div class="icres"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".5" stop-color="#e6c97a"/><stop offset="1" stop-color="#a07a2c"/></linearGradient></defs><path d="M70 12a48 48 0 1 0 38 74A40 40 0 1 1 70 12Z" fill="url(#cg1)"/><g fill="#e6c97a" transform="translate(92 30)"><rect x="-7" y="-7" width="14" height="14"/><rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"/></g></svg></div>
     <svg class="istar" viewBox="0 0 400 400" aria-hidden="true"><g><path d="M100 100h200v200H100Z"/><path d="M200 59.4 340.6 200 200 340.6 59.4 200Z"/><circle cx="200" cy="200" r="72"/><circle cx="200" cy="200" r="178" stroke-dasharray="2 10"/></g></svg>
     <svg class="iarch" viewBox="0 0 400 470" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 469V200A199 199 0 0 1 399 200V469"/><path class="inner" pathLength="1" d="M17 469V203A183 183 0 0 1 383 203V469"/></svg>
     <p class="iar kufi" aria-hidden="true">مطعم مزايا</p>
     <h2 class="iname" aria-label="Mazaya"><span>M</span><span>A</span><span>Z</span><span>A</span><span>Y</span><span>A</span></h2>
     <div class="iorn" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p class="igreet" data-fest-greet></p>
     <p class="icity">GIESSEN · <span class="kufi" style="letter-spacing:0;font-size:16px;color:var(--gold)">غيسن</span></p>
     <div class="ipick" role="group" aria-label="Sprache wählen · اختر اللغة">
       <button type="button" data-pick="de" lang="de">Deutsch</button>
@@ -321,6 +341,7 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
       <a class="btn solid sm js-wa" href="#bestellen"><svg><use href="#i-wa"/></svg><span data-i18n="wa">WhatsApp</span></a>
     </div>
   </div>
+  <div class="festbar" role="status"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".5" stop-color="#e6c97a"/><stop offset="1" stop-color="#a07a2c"/></linearGradient></defs><path d="M70 12a48 48 0 1 0 38 74A40 40 0 1 1 70 12Z" fill="url(#cg2)"/><g fill="#e6c97a" transform="translate(92 30)"><rect x="-7" y="-7" width="14" height="14"/><rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"/></g></svg><span data-fest-bar></span></div>
 </header>
 
 <div class="bgfx" aria-hidden="true"></div>
@@ -330,6 +351,7 @@ html[dir=rtl] #intro .iskip{right:max(16px,env(safe-area-inset-right))}
   <div class="hshade"></div>
   <div class="wrap in">
     <div class="txt">
+      <p class="festhero"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="cg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".5" stop-color="#e6c97a"/><stop offset="1" stop-color="#a07a2c"/></linearGradient></defs><path d="M70 12a48 48 0 1 0 38 74A40 40 0 1 1 70 12Z" fill="url(#cg3)"/><g fill="#e6c97a" transform="translate(92 30)"><rect x="-7" y="-7" width="14" height="14"/><rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"/></g></svg><span data-fest-greet></span></p>
       <p class="ar kufi">مطعم مزايا</p>
       <h1 class="serif latin">MAZAYA</h1>
       <p class="city">GIESSEN · <span class="kufi">غيسن</span></p>
@@ -458,6 +480,10 @@ const WA_TEXT = { de: 'Salam, ich möchte gerne bestellen:', ar: 'السلام �
 const ADRESSE = 'Bahnhofstraße 92, 35390 Gießen';
 const HOURS = { de: [['Montag bis Sonntag','9–23 Uhr']], ar: [['من الاثنين إلى الأحد','9:00 – 23:00']] };
 const OPEN = 9, CLOSE = 23; // für die Anzeige „Jetzt geöffnet“
+// Festtags-Design: 'auto' = automatisch nach islamischem Kalender (Umm al-Qura)
+// oder fest einstellen: 'ramadan', 'eid-fitr', 'eid-adha', 'neujahr', 'aus'
+// Vorschau ohne Änderung: mazaya-giessen.de/?fest=ramadan
+const FEST = 'auto';
 
 
 // [Name, Preis, Beschreibung, Menüpreis]
@@ -659,6 +685,81 @@ const setOpen = () => {
   });
 };
 
+
+/* Festtage */
+const FESTS = {
+  ramadan: { greet:{ de:'Ramadan Kareem', ar:'رمضان كريم' },
+    bar:{ de:'<b>Ramadan Kareem</b> · Iftar heute ca. {iftar} Uhr. Bestell dein Iftar rechtzeitig vor.', ar:'<b>رمضان كريم</b> · الإفطار اليوم حوالي الساعة {iftar}. اطلب إفطارك مسبقاً.' } },
+  'eid-fitr': { greet:{ de:'Eid Mubarak', ar:'عيد فطر مبارك' },
+    bar:{ de:'<b>Eid Mubarak!</b> Wir wünschen euch und euren Familien ein gesegnetes Zuckerfest.', ar:'<b>عيد فطر مبارك!</b> كل عام وأنتم بخير.' } },
+  'eid-adha': { greet:{ de:'Eid al-Adha Mubarak', ar:'عيد أضحى مبارك' },
+    bar:{ de:'<b>Eid al-Adha Mubarak!</b> Wir wünschen euch ein gesegnetes Opferfest.', ar:'<b>عيد أضحى مبارك!</b> كل عام وأنتم بخير.' } },
+  neujahr: { greet:{ de:'Frohes neues Jahr {hy}', ar:'عام هجري سعيد {hy}' },
+    bar:{ de:'<b>Frohes neues islamisches Jahr {hy}</b> · Wir wünschen euch ein gesegnetes Jahr.', ar:'<b>كل عام وأنتم بخير</b> · عام هجري جديد {hy}' } }
+};
+const hijri = d => {
+  for (const cal of ['islamic-umalqura', 'islamic']) {
+    try {
+      const p = new Intl.DateTimeFormat('en-u-ca-' + cal + '-nu-latn', { timeZone: 'Europe/Berlin', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(d);
+      const g = t => parseInt((p.find(x => x.type === t) || {}).value, 10);
+      if (g('month')) return { y: g('year'), m: g('month'), d: g('day') };
+    } catch (e) {}
+  }
+  return null;
+};
+const detectFest = () => {
+  let f = FEST;
+  try { const q = new URLSearchParams(location.search).get('fest'); if (q) f = q; } catch (e) {}
+  if (f === 'aus') return null;
+  if (f !== 'auto') return FESTS[f] ? f : null;
+  const h = hijri(new Date());
+  if (!h) return null;
+  if (h.m === 9) return 'ramadan';
+  if (h.m === 10 && h.d <= 3) return 'eid-fitr';
+  if (h.m === 12 && h.d >= 10 && h.d <= 13) return 'eid-adha';
+  if (h.m === 1 && h.d <= 2) return 'neujahr';
+  return null;
+};
+// Sonnenuntergang in Gießen (NOAA-Näherung, ± 1–2 Min.) für die Iftar-Zeit
+const sunset = () => {
+  const lat = 50.5833, lon = 8.6667, rad = Math.PI / 180;
+  const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-').map(Number);
+  const N = Math.round((Date.UTC(p[0], p[1] - 1, p[2]) - Date.UTC(p[0], 0, 0)) / 864e5), lh = lon / 15, t = N + (18 - lh) / 24, M = 0.9856 * t - 3.289;
+  const L = (M + 1.916 * Math.sin(M * rad) + 0.020 * Math.sin(2 * M * rad) + 282.634 + 360) % 360;
+  let RA = (Math.atan(0.91764 * Math.tan(L * rad)) / rad + 360) % 360;
+  RA = (RA + Math.floor(L / 90) * 90 - Math.floor(RA / 90) * 90) / 15;
+  const sd = 0.39782 * Math.sin(L * rad), cd = Math.cos(Math.asin(sd));
+  const H = Math.acos((Math.cos(90.833 * rad) - sd * Math.sin(lat * rad)) / (cd * Math.cos(lat * rad))) / rad / 15;
+  let UT = (H + RA - 0.06571 * t - 6.622 - lh) % 24; if (UT < 0) UT += 24;
+  return new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit' }).format(new Date(Date.UTC(p[0], p[1] - 1, p[2]) + UT * 36e5));
+};
+const FEST_NOW = detectFest();
+const twinkles = (box, n) => {
+  for (let k = 0; k < n; k++) {
+    const t = document.createElement('i');
+    t.className = 'twk';
+    t.style.left = (Math.random() * 100) + '%';
+    t.style.top = (Math.random() * 70) + '%';
+    const sz = 1.5 + Math.random() * 2.5;
+    t.style.width = t.style.height = sz + 'px';
+    t.style.animationDuration = (1.6 + Math.random() * 3) + 's';
+    t.style.animationDelay = (-Math.random() * 4) + 's';
+    box.appendChild(t);
+  }
+};
+const applyFest = () => {
+  if (!FEST_NOW) return;
+  const f = FESTS[FEST_NOW], h = hijri(new Date()) || { y: '' };
+  const fill = str => str.replace('{hy}', h.y).replace('{iftar}', FEST_NOW === 'ramadan' ? sunset() : '');
+  document.querySelectorAll('[data-fest-greet]').forEach(el => { el.textContent = fill(f.greet[LANG]); });
+  document.querySelectorAll('[data-fest-bar]').forEach(el => { el.innerHTML = fill(f.bar[LANG]); });
+};
+if (FEST_NOW) {
+  document.documentElement.dataset.fest = FEST_NOW;
+  twinkles(document.querySelector('.bgfx'), FEST_NOW === 'ramadan' ? 60 : 40);
+  if ($('intro')) twinkles($('intro'), FEST_NOW === 'ramadan' ? 50 : 35);
+}
+
 /* Sprache umschalten */
 document.querySelectorAll('[data-i18n],[data-i18n-html]').forEach(el => { el.dataset.de = el.dataset.i18nHtml ? el.innerHTML : el.textContent; });
 document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.dataset.deAria = el.getAttribute('aria-label'); });
@@ -674,7 +775,7 @@ const setLang = (lang, save) => {
   b.textContent = LANG === 'ar' ? 'DE' : 'عربي';
   b.lang = LANG === 'ar' ? 'de' : 'ar';
   b.setAttribute('aria-label', LANG === 'ar' ? 'Deutsch' : 'العربية');
-  renderMenu(); setWa(); setOpen();
+  renderMenu(); setWa(); setOpen(); applyFest();
   if (save) { try { localStorage.setItem('mz-lang', LANG); } catch (e) {} }
 };
 let startLang = 'de';
@@ -722,6 +823,10 @@ if (reduce || !intro.animate) {
   a(q('.iorn'), [{ opacity: 0, transform: 'scaleX(.3)' }, { opacity: 1, transform: 'none' }], { duration: 700, delay: 1150 });
   a(q('.icity'), [{ opacity: 0, letterSpacing: '.6em' }, { opacity: 1, letterSpacing: '.4em' }], { duration: 800, delay: 1250 });
   a(q('.ipick'), [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 700, delay: 1700 });
+  if (FEST_NOW) {
+    a(q('.icres'), [{ opacity: 0, transform: 'translateY(-24px) rotate(-25deg) scale(.7)' }, { opacity: 1, transform: 'none' }], { duration: 1400, delay: 500, easing: 'cubic-bezier(.2,.9,.2,1.1)' });
+    a(q('.igreet'), [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 800, delay: 1400 });
+  }
   if (innerWidth / innerHeight < 1) {
     // Hochformat: Laternen näher zur Mitte, damit sie im Bild bleiben
     const xs = [590, 690, 910, 1010];
@@ -745,7 +850,7 @@ if (reduce || !intro.animate) {
     const out = { duration: 900, easing: EIO, fill: 'forwards' };
     q('.ic').animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(1.06)' }], { duration: 500, easing: E, fill: 'forwards' });
     q('.iskip').animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' });
-    [q('.ideco'), ...intro.querySelectorAll('.dust')].forEach(el => el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 400, fill: 'forwards' }));
+    [q('.ideco'), ...intro.querySelectorAll('.dust,.twk')].forEach(el => el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 400, fill: 'forwards' }));
     q('.half.l').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-101%)' }], { ...out, delay: 250 });
     q('.half.r').animate([{ transform: 'translateX(0)' }, { transform: 'translateX(101%)' }], { ...out, delay: 250 })
       .finished.then(finish);
